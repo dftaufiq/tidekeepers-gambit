@@ -1,5 +1,11 @@
 # Tidekeeper's Gambit — 36 cards, 12 relics, 11 foe kinds, 3 acts
 
+[![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/dftaufiq/tidekeepers-gambit/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/dftaufiq/tidekeepers-gambit/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
+
 A roguelike deckbuilder about keeping the last lighthouse on a haunted coast.
 Ghost ships ride the tide in; you read their telegraphed intents and answer
 with currents, gales and lantern-light.
